@@ -1,12 +1,12 @@
 iTestFrame安装及使用
-1.安装
-1，下载整个安装包，包括文件夹：iTestFrame、Python27、install_admin.bat.
-2，以管理员身份运行install_admin.bat即可安装成功（目的是：覆盖C：/Python27）
+* 1.安装
+1. 下载整个安装包，包括文件夹：iTestFrame、Python27、install_admin.bat.
+2. 以管理员身份运行install_admin.bat即可安装成功（目的是：覆盖C：/Python27）
 
-2.使用
-1，在IDE环境中运行
+* 2.使用
+1. 在IDE环境中运行
 此处举例的编辑编译环境为Pycharm。
-1，配置引擎配置文件（TestEngineConfig.ini的配置）。
+2. 配置引擎配置文件（TestEngineConfig.ini的配置）。
 [TestParams]
 ; 运行模式，0：调试模式（输出到控制台）， 1：正式模式（有html报告）;默认为 1
 runModel=1
@@ -37,11 +37,11 @@ responseTimeOut=20
 ;分析性能时，间隔分析递增时间 单位：S ,默认5S
 responseSplitTime=5
 
-2，在CMD中运行
-1)同样可以先配置引擎配置文件（TestEngineConfig.ini的配置）
+3. 在CMD中运行
+3. 1. 同样可以先配置引擎配置文件（TestEngineConfig.ini的配置）
 再执行命令： python MyTestEngine.py -f TestEngineConfig.ini
 
-2)无需配置，直接运行命令行：
+3. 2. 无需配置，直接运行命令行：
 python E:\WorkSpace\MyPythonTools\iTestFrame\MyTestEngine.py **args
    -f: 测试引擎配置文件名称，默认请填写：TestEngineConfig.ini
    -m: 运行模式，0：调试模式（输出到控制台）， 1：正式模式（有html报告）;默认为 1
@@ -67,25 +67,25 @@ python E:\WorkSpace\MyPythonTools\iTestFrame\MyTestEngine.py **args
 例如：python E:\WorkSpace\MyPythonTools\iTestFrame\MyTestEngine.py -m 1 -L 2H -w 30S -e 20 -t 3 -s test_Sample_1,test_Sample_2 -o 20 -c 2
 以正式模式运行、循环执行2小时、每次循环间隔时间30秒、并发线程20个，以指定用例名称构建用例集、用例为（test_Sample_1,test_Sample_2）、性能分析最大响应超时未20S，每递增2秒分析一次。
 
-3)案例说明
-1，执行命令：python E:\WorkSpace\MyPythonTools\iTestFrame\MyTestEngine.py -e 20 -t 3 -s  test_Sample_2
+3. 3. 案例说明
+3. 3. 1. 执行命令：python E:\WorkSpace\MyPythonTools\iTestFrame\MyTestEngine.py -e 20 -t 3 -s  test_Sample_2
 
 
-2，查看TestReport.html (Log\TestReport.html)
+3. 3. 2. 查看TestReport.html (Log\TestReport.html)
 
 
 其中有所有脚本执行报告，失败的用例，可以查看的失败位置及信息，用于定位
 
-2，查看脚本详细执行日志
+3. 3. 3.查看脚本详细执行日志
 如果由并发，则只能查看到所有脚本执行的总日志、如果是串行，则可看到单个脚本执行的日志
 
 
-3，查看所有脚本执行时间及结果
+3. 3. 4.查看所有脚本执行时间及结果
 
 
 
-4，查看性能csv报告
+3. 3. 5.查看性能csv报告
 
 
-5，查看性能走势图
+3. 3. 6.查看性能走势图
 
